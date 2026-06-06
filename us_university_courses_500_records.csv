@@ -1,0 +1,501 @@
+id,course_name,category,top_university,avg_annual_tuition_usd,avg_enrollment,starting_salary_usd,salary_after_5_years_usd,salary_after_10_years_usd,employability_rate_pct,projected_growth_pct,demand_level,stem_field
+1,Electrical Engineering,Engineering,MIT,56160,22858,99113,134341,234011,96.8,4.4,High,Yes
+2,Public Health,Healthcare,UC Berkeley,61051,13067,101579,174662,235442,79.3,19.8,High,No
+3,International Relations,Humanities,Stanford University,56712,12799,82803,109242,152676,93.2,31.0,Very High,No
+4,Mathematics,STEM,Harvard University,47607,10479,97882,167690,268704,96.6,17.8,High,Yes
+5,Digital Media,Design,University of Washington,60723,5374,72304,102316,138031,80.1,34.3,High,No
+6,Electrical Engineering,Engineering,Harvard University,25117,2718,87060,119515,204774,94.2,16.3,High,Yes
+7,Mathematics,STEM,UCLA,47999,16888,107123,162936,212478,98.1,18.4,Very High,Yes
+8,Marketing,Business,University of Texas,45828,15196,113269,166588,236418,78.8,20.5,Very High,No
+9,Economics,Business,Harvard University,22612,14814,101927,169557,270273,87.9,9.7,Very High,No
+10,Architecture,Design,University of Washington,31463,6652,68462,112234,136591,79.5,8.9,Very High,No
+11,Software Engineering,Technology,Carnegie Mellon,18959,23303,72302,96728,156444,89.5,19.0,High,Yes
+12,Pharmacy,Healthcare,Cornell University,50608,8018,79775,137432,203393,91.4,30.6,Very High,No
+13,Business Administration,Business,Cornell University,22197,22917,73109,115875,151909,91.8,2.1,Medium,No
+14,Supply Chain Management,Business,University of Texas,14089,6762,73872,102170,178185,87.0,29.6,High,No
+15,Graphic Design,Design,University of Texas,26082,23220,79987,135718,196026,89.3,22.2,High,No
+16,Supply Chain Management,Business,University of Texas,53221,20072,65676,114148,183466,91.4,10.6,Medium,No
+17,Pharmacy,Healthcare,University of Washington,45473,7274,53481,78194,100469,97.6,25.6,Medium,No
+18,Biology,Life Sciences,University of Washington,20373,7868,116977,185774,287960,81.7,32.8,Very High,Yes
+19,Biotechnology,Life Sciences,University of Texas,28550,12106,86757,119950,241920,90.4,24.6,High,Yes
+20,Aerospace Engineering,Engineering,University of Texas,44393,5260,56501,80920,118994,85.1,2.4,High,Yes
+21,Pharmacy,Healthcare,UCLA,59587,9135,78527,128075,145838,84.8,31.4,Very High,No
+22,Marketing,Business,Stanford University,59341,8580,86208,126013,165939,80.4,3.8,Medium,No
+23,Architecture,Design,University of Michigan,47308,16437,95141,170521,234518,84.5,25.3,Medium,No
+24,Aerospace Engineering,Engineering,University of Washington,26586,23210,113574,204187,290257,84.5,27.1,Medium,Yes
+25,Aerospace Engineering,Engineering,Carnegie Mellon,28164,20609,84206,143046,212933,88.7,2.7,Medium,Yes
+26,Economics,Business,University of Michigan,18741,13633,105340,171941,225697,84.4,30.2,Very High,No
+27,Statistics,STEM,UC Berkeley,16864,8554,113281,149120,258207,93.9,23.5,Very High,Yes
+28,Civil Engineering,Engineering,University of Texas,53571,747,49119,66084,109933,96.6,19.8,High,Yes
+29,Nursing,Healthcare,Carnegie Mellon,36426,6790,57628,78960,111845,80.5,15.4,High,No
+30,Information Systems,Technology,University of Michigan,33782,6946,59163,98886,119523,97.5,19.9,High,Yes
+31,International Relations,Humanities,University of Michigan,40843,2525,53453,85156,137121,84.4,33.0,Medium,No
+32,Accounting,Business,University of Washington,18389,13758,100640,177441,279845,86.0,33.9,High,No
+33,Data Science,Technology,Carnegie Mellon,47629,2709,117873,181243,245917,91.5,5.4,Very High,Yes
+34,Supply Chain Management,Business,UCLA,46544,2865,58154,95334,153841,98.0,4.8,High,No
+35,Statistics,STEM,UC Berkeley,14860,13416,45978,82557,103409,96.2,12.7,High,Yes
+36,Chemical Engineering,Engineering,University of Michigan,24332,7760,64109,106587,141971,80.6,33.3,High,Yes
+37,Civil Engineering,Engineering,UCLA,55928,1131,62381,82217,123700,84.9,27.5,High,Yes
+38,Marketing,Business,Stanford University,44727,23957,98640,143776,205868,81.1,7.4,Medium,No
+39,Software Engineering,Technology,Stanford University,12778,20280,109599,145145,262086,91.6,23.7,Medium,Yes
+40,Public Health,Healthcare,University of Michigan,37719,724,101267,167433,243283,91.4,17.8,Very High,No
+41,Biology,Life Sciences,Cornell University,19992,20217,47863,86105,96198,84.8,16.9,Very High,Yes
+42,Public Health,Healthcare,University of Texas,48296,8280,108569,147128,286287,86.4,3.7,Medium,No
+43,Finance,Business,Carnegie Mellon,57001,9542,48886,84775,89785,81.9,21.1,Medium,No
+44,Finance,Business,UCLA,25897,5493,61761,86023,138880,81.2,16.7,Medium,No
+45,Information Systems,Technology,Carnegie Mellon,32877,17397,54893,93126,106655,80.3,10.7,Medium,Yes
+46,Digital Media,Design,Cornell University,53357,18945,103054,168117,252365,93.1,31.7,Very High,No
+47,Health Sciences,Healthcare,Cornell University,47091,6141,98843,129889,190214,80.0,29.3,Very High,No
+48,Industrial Engineering,Engineering,Harvard University,31680,13480,49065,83762,132056,94.3,18.7,Medium,Yes
+49,Mechanical Engineering,Engineering,MIT,48928,11363,95510,148952,189095,97.8,18.0,Medium,Yes
+50,Software Engineering,Technology,University of Washington,15696,7797,75789,120497,166233,79.6,16.1,High,Yes
+51,Cybersecurity,Technology,Cornell University,25977,880,84324,134327,169365,86.2,15.4,High,Yes
+52,Mathematics,STEM,UCLA,55353,23442,81342,121809,171690,78.3,14.8,Medium,Yes
+53,Industrial Engineering,Engineering,Harvard University,49797,4450,87869,153691,188097,79.1,26.5,High,Yes
+54,Mathematics,STEM,University of Texas,55538,11363,109999,164422,287444,85.1,8.0,Medium,Yes
+55,Biochemistry,Life Sciences,UC Berkeley,12919,16788,74621,109625,164372,84.7,10.5,Medium,Yes
+56,Sociology,Humanities,Stanford University,27747,13338,52488,69905,127304,83.5,34.1,Medium,No
+57,Supply Chain Management,Business,UC Berkeley,29279,1974,107608,177626,247712,90.2,33.1,High,No
+58,Nursing,Healthcare,Cornell University,21679,1278,101772,145287,237498,94.3,8.8,Very High,No
+59,Cloud Computing,Technology,University of Washington,18901,1883,99341,134378,213280,78.5,21.1,Medium,Yes
+60,Finance,Business,Harvard University,36150,12567,93868,150822,169071,88.7,25.2,Medium,No
+61,Business Administration,Business,University of Texas,54248,12108,89477,159309,206814,92.4,29.1,Medium,No
+62,Aerospace Engineering,Engineering,University of Washington,54563,20882,67728,114215,136470,97.3,19.0,Medium,Yes
+63,Economics,Business,Stanford University,13115,16768,83696,141526,216681,81.6,14.1,High,No
+64,Health Sciences,Healthcare,University of Michigan,21203,1293,99397,131491,205570,95.9,29.3,Very High,No
+65,Data Science,Technology,University of Washington,63900,18726,72884,125880,149547,88.6,22.1,High,Yes
+66,Artificial Intelligence,Technology,MIT,62917,17159,56516,92007,130185,81.5,22.9,Medium,Yes
+67,Graphic Design,Design,Harvard University,23111,12497,109234,155634,271492,84.2,7.2,Very High,No
+68,Aerospace Engineering,Engineering,University of Texas,29058,7483,58413,86869,150108,87.6,13.8,Medium,Yes
+69,Digital Media,Design,University of Texas,57506,2729,74572,116388,138291,94.6,22.0,High,No
+70,International Relations,Humanities,University of Michigan,57338,6296,78885,139900,198021,94.7,3.9,Very High,No
+71,Statistics,STEM,Stanford University,53041,8840,109632,163106,247296,88.4,27.4,Medium,Yes
+72,Architecture,Design,MIT,35291,6319,59679,84221,132427,91.4,15.7,Medium,No
+73,Aerospace Engineering,Engineering,University of Michigan,61980,11930,87458,135639,200071,86.1,25.0,High,Yes
+74,Biotechnology,Life Sciences,University of Michigan,59380,7849,63943,94004,156063,79.9,23.6,Medium,Yes
+75,Nursing,Healthcare,UCLA,36829,22229,101304,144521,238813,95.8,22.9,Medium,No
+76,Public Health,Healthcare,University of Texas,64942,7498,95604,127212,184454,90.0,18.4,High,No
+77,Mechanical Engineering,Engineering,Cornell University,30170,22745,109866,193446,268590,98.7,34.9,Medium,Yes
+78,Data Science,Technology,Harvard University,19607,14927,68720,122725,156387,84.7,4.5,High,Yes
+79,Digital Media,Design,University of Michigan,43471,11796,58841,91558,160448,95.7,11.4,High,No
+80,Biology,Life Sciences,Stanford University,12716,3974,103314,147485,202855,86.9,6.5,Medium,Yes
+81,Sociology,Humanities,University of Texas,48788,11936,96359,167002,268822,89.5,19.8,Very High,No
+82,Industrial Engineering,Engineering,Stanford University,31086,693,76558,129954,210876,97.5,25.8,High,Yes
+83,Accounting,Business,Stanford University,28867,15957,74498,127504,170446,87.7,17.3,Medium,No
+84,Psychology,Humanities,MIT,25741,6923,90391,139552,209906,93.9,33.8,Medium,No
+85,Data Science,Technology,MIT,22448,3978,89104,152824,244207,88.4,19.4,High,Yes
+86,Biochemistry,Life Sciences,University of Texas,60361,9744,95419,131783,204550,86.1,19.3,Medium,Yes
+87,Aerospace Engineering,Engineering,MIT,61655,12658,70545,100946,135741,83.9,6.3,Medium,Yes
+88,Physics,STEM,University of Washington,54007,17131,94122,160041,212767,79.5,32.9,Medium,Yes
+89,Nursing,Healthcare,University of Washington,57311,23321,100615,166959,280495,87.7,16.9,High,No
+90,Public Health,Healthcare,Harvard University,56340,20469,89339,122105,169870,79.3,29.7,Medium,No
+91,Supply Chain Management,Business,Harvard University,29474,15812,61869,111326,114658,81.7,23.3,High,No
+92,Public Health,Healthcare,University of Michigan,23893,18369,58554,93447,136021,97.7,16.7,Very High,No
+93,Health Sciences,Healthcare,UCLA,62844,4781,67839,103457,145777,87.4,27.3,Very High,No
+94,UX/UI Design,Design,Cornell University,43111,24947,99514,170677,190350,93.9,17.7,High,No
+95,Finance,Business,UCLA,19936,13095,114440,157240,263402,98.0,25.3,High,No
+96,Nursing,Healthcare,Carnegie Mellon,18157,18598,88267,158398,237741,94.3,4.0,High,No
+97,Cloud Computing,Technology,Stanford University,31091,20604,88672,158209,219881,86.6,17.1,Very High,Yes
+98,Data Science,Technology,UCLA,54426,3553,73129,95835,175536,85.2,30.4,Very High,Yes
+99,Artificial Intelligence,Technology,UC Berkeley,23967,14352,90511,119079,193691,80.7,10.7,Very High,Yes
+100,Biochemistry,Life Sciences,MIT,52242,19574,53378,93006,130469,90.5,24.3,High,Yes
+101,Industrial Engineering,Engineering,Harvard University,40317,8281,58244,99181,157842,98.2,18.1,Medium,Yes
+102,Nursing,Healthcare,University of Michigan,61878,9257,46917,72747,88589,84.3,16.9,Medium,No
+103,Graphic Design,Design,University of Michigan,24415,22974,103650,160548,196667,78.1,27.7,High,No
+104,Mathematics,STEM,Cornell University,25211,1053,96396,164859,186541,96.1,19.4,Very High,Yes
+105,Computer Science,Technology,Stanford University,58545,14201,49576,75834,120695,82.1,26.4,Medium,Yes
+106,Biochemistry,Life Sciences,University of Washington,24051,24415,101038,133000,219184,86.4,29.2,Medium,Yes
+107,International Relations,Humanities,Cornell University,28097,23691,69120,100094,146674,82.4,2.9,Very High,No
+108,Cybersecurity,Technology,University of Washington,25611,16134,69901,113905,150316,82.3,28.6,Very High,Yes
+109,Public Health,Healthcare,MIT,25944,6999,99783,166522,232175,88.9,24.6,Very High,No
+110,Finance,Business,Cornell University,30029,16892,73979,121994,163622,79.3,13.6,Very High,No
+111,Supply Chain Management,Business,Carnegie Mellon,15313,23368,79454,105605,181654,87.4,12.5,Medium,No
+112,Civil Engineering,Engineering,University of Michigan,33719,20556,79288,142485,201957,78.0,18.8,Medium,Yes
+113,Cloud Computing,Technology,Harvard University,62476,11617,95507,138120,206524,97.9,10.6,Very High,Yes
+114,Supply Chain Management,Business,Cornell University,32463,5669,102106,144924,215944,80.1,7.5,Very High,No
+115,Genetics,Life Sciences,MIT,62320,1765,48442,78041,128212,86.9,2.8,Medium,Yes
+116,Finance,Business,Cornell University,14268,7530,64254,110083,119556,93.0,24.3,Medium,No
+117,Mechanical Engineering,Engineering,University of Texas,44689,20180,83635,138841,190524,79.9,23.4,Medium,Yes
+118,International Relations,Humanities,Stanford University,39618,2239,111740,165952,220064,91.5,3.0,Medium,No
+119,Digital Media,Design,University of Washington,64019,2445,69729,97014,151206,85.3,25.9,Very High,No
+120,Chemistry,STEM,MIT,20886,14647,96698,142884,194225,90.6,34.8,High,Yes
+121,Digital Media,Design,Carnegie Mellon,55328,8975,98728,158572,232320,81.5,25.5,High,No
+122,Mechanical Engineering,Engineering,Stanford University,14815,2222,61094,99031,121202,82.6,4.0,Very High,Yes
+123,Finance,Business,Stanford University,26726,19444,68966,92091,134042,84.6,14.8,Very High,No
+124,Artificial Intelligence,Technology,UCLA,18701,20510,96355,159950,237476,89.4,25.4,Very High,Yes
+125,Biochemistry,Life Sciences,University of Michigan,55984,14963,48533,82272,120539,91.4,9.0,Very High,Yes
+126,Mathematics,STEM,Harvard University,22799,10890,97422,143860,186973,82.3,13.8,Very High,Yes
+127,Digital Media,Design,University of Michigan,57107,8450,84902,139948,205117,88.9,7.5,Medium,No
+128,Chemistry,STEM,Carnegie Mellon,60250,18318,52004,81443,128890,89.1,7.2,Medium,Yes
+129,Mechanical Engineering,Engineering,University of Texas,32820,6914,100219,177609,225711,86.6,28.8,Medium,Yes
+130,Marketing,Business,University of Texas,61318,19872,54001,83105,98873,97.6,22.7,High,No
+131,Cybersecurity,Technology,Cornell University,41821,16861,95907,165228,241933,98.3,31.4,Medium,Yes
+132,Civil Engineering,Engineering,University of Michigan,58577,12913,115592,177294,305126,95.3,17.8,Very High,Yes
+133,International Relations,Humanities,UC Berkeley,41639,12323,78124,108573,217098,87.2,19.4,Medium,No
+134,Biotechnology,Life Sciences,UCLA,16115,4833,51458,77518,104969,80.5,18.9,Very High,Yes
+135,Civil Engineering,Engineering,Carnegie Mellon,24787,24027,84502,113812,186744,88.4,24.5,Medium,Yes
+136,Chemical Engineering,Engineering,Cornell University,20826,23104,107856,176744,233234,90.7,29.4,High,Yes
+137,Pharmacy,Healthcare,Stanford University,41860,2067,114328,174697,233003,93.6,20.8,Very High,No
+138,Business Administration,Business,Harvard University,14966,20750,61881,108615,151008,78.3,4.9,Very High,No
+139,Computer Science,Technology,Stanford University,28678,3763,74836,98798,185409,86.1,32.4,Very High,Yes
+140,Finance,Business,University of Washington,50919,8375,63006,105963,160819,79.0,9.5,Very High,No
+141,Civil Engineering,Engineering,Stanford University,51001,16785,83131,116710,150095,78.1,25.4,Medium,Yes
+142,Chemical Engineering,Engineering,MIT,42097,2584,87231,130777,210459,80.6,32.9,Medium,Yes
+143,Public Health,Healthcare,MIT,40945,22367,97776,151532,227962,95.3,17.7,High,No
+144,Architecture,Design,MIT,60916,13665,94950,164709,212131,95.3,3.9,Medium,No
+145,Computer Science,Technology,Harvard University,54986,21308,85505,152084,204868,82.6,21.4,High,Yes
+146,Genetics,Life Sciences,Harvard University,19746,2829,55613,99343,115646,93.7,18.0,Medium,Yes
+147,Computer Science,Technology,Cornell University,35238,19035,83685,146603,176551,80.6,10.5,High,Yes
+148,Physics,STEM,Harvard University,40966,10830,48297,66641,118426,89.1,12.4,Very High,Yes
+149,Finance,Business,MIT,45845,17960,115590,206527,261975,86.9,9.6,High,No
+150,International Relations,Humanities,UC Berkeley,33113,10704,94079,130843,235992,92.1,29.3,High,No
+151,Data Science,Technology,Stanford University,36927,2453,96412,161199,236975,84.6,26.2,Very High,Yes
+152,Biotechnology,Life Sciences,UCLA,52111,12599,98256,143980,262918,98.3,10.1,High,Yes
+153,Finance,Business,University of Texas,63846,7516,118719,196542,241043,87.1,15.9,Very High,No
+154,International Relations,Humanities,University of Texas,20118,3419,58655,102067,164065,87.5,25.9,High,No
+155,Graphic Design,Design,University of Michigan,64343,24958,80235,142101,173093,98.4,28.7,Medium,No
+156,Software Engineering,Technology,University of Washington,17485,10479,107052,155355,221578,79.3,6.3,High,Yes
+157,Aerospace Engineering,Engineering,University of Texas,24367,676,74939,112924,171437,94.7,6.2,High,Yes
+158,Software Engineering,Technology,University of Michigan,55938,22256,53402,81101,108670,79.2,30.3,Medium,Yes
+159,Civil Engineering,Engineering,UCLA,19001,22398,72328,129490,197804,78.3,30.7,Medium,Yes
+160,Psychology,Humanities,UC Berkeley,30222,16324,101601,138440,214380,97.3,24.1,Very High,No
+161,Graphic Design,Design,Harvard University,23469,21180,61339,99747,111077,82.4,9.1,Very High,No
+162,Biomedical Engineering,Engineering,MIT,54238,22872,70443,109271,133076,92.0,29.0,Very High,Yes
+163,Pharmacy,Healthcare,University of Michigan,48059,8119,108753,152731,211837,89.6,8.8,Very High,No
+164,Political Science,Humanities,Harvard University,22935,3740,64114,85468,124305,95.8,4.4,Medium,No
+165,Software Engineering,Technology,Carnegie Mellon,51078,18761,91524,155425,253850,97.1,16.5,Very High,Yes
+166,Finance,Business,Carnegie Mellon,58136,11451,117995,156444,238867,88.3,2.2,Very High,No
+167,Accounting,Business,Carnegie Mellon,19541,8498,72158,108724,151963,87.0,21.3,Very High,No
+168,Electrical Engineering,Engineering,Harvard University,20513,10284,116470,169617,263742,94.0,22.6,Medium,Yes
+169,Biochemistry,Life Sciences,MIT,56412,19044,48142,74684,101034,87.2,28.4,High,Yes
+170,Biochemistry,Life Sciences,Cornell University,62492,2278,114768,178166,261976,91.8,6.8,Medium,Yes
+171,Industrial Engineering,Engineering,Stanford University,48303,21017,116711,158530,298919,97.4,26.1,Medium,Yes
+172,International Relations,Humanities,UC Berkeley,44545,17845,58734,95827,139001,84.6,17.1,Very High,No
+173,Nursing,Healthcare,Carnegie Mellon,57791,1032,46388,61423,120021,79.7,34.1,Very High,No
+174,Civil Engineering,Engineering,Stanford University,23496,4519,98595,146891,186418,98.7,31.8,Medium,Yes
+175,Electrical Engineering,Engineering,Carnegie Mellon,45074,7040,106118,153587,215639,89.4,26.1,Very High,Yes
+176,Civil Engineering,Engineering,Stanford University,46758,7456,68846,95618,152247,98.4,12.4,High,Yes
+177,Industrial Engineering,Engineering,Stanford University,24850,7085,115342,172215,254480,90.6,17.3,Medium,Yes
+178,Chemistry,STEM,Cornell University,19570,12790,76866,123084,140300,97.1,24.5,High,Yes
+179,Accounting,Business,University of Washington,17421,20952,100796,150768,264137,98.4,15.3,Medium,No
+180,Biotechnology,Life Sciences,UCLA,13799,1769,102044,136829,248478,79.9,24.6,Medium,Yes
+181,Political Science,Humanities,Harvard University,38467,6910,55897,73715,114772,97.6,27.7,Medium,No
+182,Industrial Engineering,Engineering,Cornell University,23484,13697,91608,127667,224346,96.0,4.3,High,Yes
+183,Accounting,Business,UC Berkeley,14710,2779,110528,195100,269215,80.8,3.5,Very High,No
+184,Business Administration,Business,Cornell University,17042,18070,68728,91259,132729,82.6,22.5,Very High,No
+185,Data Science,Technology,University of Texas,25037,17229,81113,145479,152089,82.5,19.9,Very High,Yes
+186,Economics,Business,Stanford University,15118,12807,90958,145762,237368,86.1,4.9,Very High,No
+187,Biotechnology,Life Sciences,University of Michigan,55271,12462,60005,102560,135955,90.2,17.2,Very High,Yes
+188,Artificial Intelligence,Technology,Cornell University,49304,16703,106400,183230,239807,80.2,22.9,High,Yes
+189,Biology,Life Sciences,Carnegie Mellon,60204,23789,82498,124042,220140,89.2,17.1,Medium,Yes
+190,Civil Engineering,Engineering,UC Berkeley,56095,7890,64535,84108,175941,98.4,20.6,Medium,Yes
+191,Data Science,Technology,Cornell University,37160,19738,114517,193703,215749,82.6,7.1,High,Yes
+192,Biotechnology,Life Sciences,University of Texas,48711,18240,55176,80956,107278,80.1,25.4,High,Yes
+193,Health Sciences,Healthcare,UC Berkeley,28737,10746,57336,82586,130970,88.7,17.0,Very High,No
+194,Graphic Design,Design,UC Berkeley,23762,19138,72877,97561,153828,89.3,23.5,Very High,No
+195,Software Engineering,Technology,University of Washington,28693,543,69409,124627,167661,79.7,25.5,High,Yes
+196,Genetics,Life Sciences,University of Texas,60359,3626,54991,93529,113959,93.8,20.0,Medium,Yes
+197,Cloud Computing,Technology,MIT,15398,2659,103518,152510,202907,87.0,28.7,Very High,Yes
+198,Cloud Computing,Technology,UC Berkeley,38465,20904,77686,135351,214915,84.5,4.5,Very High,Yes
+199,Industrial Engineering,Engineering,Harvard University,59039,10174,71748,120829,141280,93.0,22.4,Very High,Yes
+200,Pharmacy,Healthcare,Cornell University,25806,3903,90554,129383,173817,85.0,17.9,Very High,No
+201,Information Systems,Technology,Stanford University,56854,6543,70995,115773,145727,89.9,8.4,High,Yes
+202,Mechanical Engineering,Engineering,Carnegie Mellon,42176,21010,70948,110886,179937,91.0,8.1,High,Yes
+203,Digital Media,Design,Stanford University,57277,22107,95458,150268,230423,84.4,27.8,High,No
+204,Mathematics,STEM,University of Washington,48779,14577,100582,144973,189604,83.2,4.8,High,Yes
+205,Architecture,Design,University of Washington,63323,12086,49055,84709,96899,98.0,2.4,Very High,No
+206,Software Engineering,Technology,Carnegie Mellon,22018,4473,52904,80728,106153,97.1,27.4,High,Yes
+207,Graphic Design,Design,University of Michigan,28998,12820,86466,121613,217655,85.9,9.1,Very High,No
+208,Genetics,Life Sciences,University of Michigan,37247,9862,116170,151222,293860,85.0,4.5,Medium,Yes
+209,Graphic Design,Design,UC Berkeley,60959,11315,108141,155581,225274,90.8,23.3,High,No
+210,Economics,Business,University of Michigan,24010,1026,106881,163028,245872,88.5,29.9,Very High,No
+211,Health Sciences,Healthcare,UCLA,42794,5006,45591,59506,89710,88.0,32.1,High,No
+212,Psychology,Humanities,University of Washington,50106,4324,77105,114590,198501,80.4,22.2,Medium,No
+213,Industrial Engineering,Engineering,UC Berkeley,31306,24649,95111,129491,216178,92.6,19.2,Very High,Yes
+214,Mechanical Engineering,Engineering,Harvard University,42106,20842,102089,145123,201639,90.5,21.5,Very High,Yes
+215,Health Sciences,Healthcare,University of Texas,14429,5593,49861,70781,99503,97.8,5.7,Very High,No
+216,Cybersecurity,Technology,University of Michigan,18812,16569,61274,82995,143563,87.5,27.1,Very High,Yes
+217,Digital Media,Design,Harvard University,40024,16599,91394,132902,171117,94.7,9.3,Medium,No
+218,Health Sciences,Healthcare,Harvard University,24088,4546,51870,86704,114149,99.0,6.4,Medium,No
+219,Mathematics,STEM,UC Berkeley,36777,8717,65400,105366,119570,82.3,5.2,Very High,Yes
+220,Civil Engineering,Engineering,University of Michigan,59289,15073,76691,103275,142618,91.6,33.4,High,Yes
+221,International Relations,Humanities,Carnegie Mellon,28077,24651,93502,135503,173087,82.2,27.8,Very High,No
+222,Finance,Business,MIT,57407,22999,57647,78808,139896,94.8,30.9,Very High,No
+223,Public Health,Healthcare,Harvard University,19784,15715,71490,107340,185229,78.3,34.1,Very High,No
+224,Sociology,Humanities,UC Berkeley,43953,23115,113927,174046,307354,89.9,23.8,Very High,No
+225,Business Administration,Business,MIT,16049,23464,89184,136843,172185,97.0,22.3,High,No
+226,Marketing,Business,UCLA,25786,18588,80609,117379,155284,90.6,30.9,Medium,No
+227,Biology,Life Sciences,MIT,34245,15843,76528,110913,148167,98.4,30.7,High,Yes
+228,Industrial Engineering,Engineering,Cornell University,58465,4723,61381,104442,134223,80.6,26.8,Medium,Yes
+229,Mathematics,STEM,UCLA,50461,13210,49951,65865,127913,93.9,20.9,Very High,Yes
+230,Biology,Life Sciences,University of Michigan,20067,11960,50111,80809,108919,85.2,26.5,Medium,Yes
+231,Nursing,Healthcare,UCLA,38327,13722,102006,138251,247542,88.3,11.5,High,No
+232,Genetics,Life Sciences,Cornell University,15303,16806,73336,103242,171264,98.4,28.3,High,Yes
+233,Business Administration,Business,Carnegie Mellon,64129,12458,83352,135335,153891,82.3,26.5,High,No
+234,Political Science,Humanities,MIT,38241,5323,87743,141900,174096,84.3,10.5,Medium,No
+235,Finance,Business,UCLA,29835,21411,102532,148550,216716,85.3,21.6,Very High,No
+236,Biotechnology,Life Sciences,Harvard University,28874,21748,67959,111377,160581,90.1,7.9,High,Yes
+237,Health Sciences,Healthcare,UC Berkeley,41293,9035,109056,163769,285892,85.4,19.8,High,No
+238,Aerospace Engineering,Engineering,Stanford University,45268,3697,90254,150816,213817,81.6,19.4,Medium,Yes
+239,Health Sciences,Healthcare,Cornell University,38102,3238,51946,87871,100643,86.7,15.2,High,No
+240,Pharmacy,Healthcare,Cornell University,17088,21339,98964,160141,201552,93.9,27.3,Very High,No
+241,Accounting,Business,University of Washington,17211,15423,46149,61106,127526,86.2,8.4,High,No
+242,Data Science,Technology,University of Washington,47961,15910,55368,98561,129621,84.9,28.6,Very High,Yes
+243,Accounting,Business,UC Berkeley,28805,7896,98015,141599,195329,80.9,18.3,High,No
+244,Mathematics,STEM,Stanford University,21571,19331,108815,167997,220342,95.4,24.2,Medium,Yes
+245,Digital Media,Design,Harvard University,58003,5589,90278,149910,200948,86.8,31.4,High,No
+246,Artificial Intelligence,Technology,Carnegie Mellon,33051,13241,100596,151063,232395,97.4,29.0,High,Yes
+247,Cybersecurity,Technology,MIT,22745,21356,85895,123145,216014,90.3,15.6,Medium,Yes
+248,Data Science,Technology,University of Michigan,26967,19429,104188,145118,220426,82.6,13.4,Very High,Yes
+249,Genetics,Life Sciences,MIT,17871,20041,63355,110461,121244,98.6,25.9,Very High,Yes
+250,Industrial Engineering,Engineering,MIT,34254,21573,54506,93877,122775,85.9,20.5,Medium,Yes
+251,Business Administration,Business,UC Berkeley,59781,2422,71377,110110,145488,92.4,19.6,Very High,No
+252,Chemical Engineering,Engineering,Stanford University,29670,2599,94960,150193,254469,91.9,21.9,Very High,Yes
+253,Biotechnology,Life Sciences,University of Washington,37667,13000,74409,107097,158145,97.6,24.1,Very High,Yes
+254,Software Engineering,Technology,UC Berkeley,55453,23506,62832,86063,113962,89.4,7.7,Very High,Yes
+255,Genetics,Life Sciences,MIT,30252,20231,100229,177110,195447,81.3,22.5,High,Yes
+256,Biotechnology,Life Sciences,UCLA,38302,5915,48155,85126,104489,97.2,4.6,High,Yes
+257,Biotechnology,Life Sciences,Carnegie Mellon,26405,22887,59130,85816,134922,97.3,22.0,Very High,Yes
+258,Computer Science,Technology,Cornell University,18763,2154,66430,89836,156469,83.6,3.1,Medium,Yes
+259,Marketing,Business,Cornell University,42731,18400,74648,104653,208263,93.5,20.7,Very High,No
+260,International Relations,Humanities,MIT,56996,7691,111051,159164,262102,82.8,17.1,Medium,No
+261,Health Sciences,Healthcare,UCLA,40837,6098,54533,73917,132597,82.5,32.5,Medium,No
+262,UX/UI Design,Design,Carnegie Mellon,60682,1600,58593,82267,117257,96.3,5.0,Medium,No
+263,International Relations,Humanities,UCLA,55120,16657,109903,148247,265262,97.4,5.8,Medium,No
+264,Information Systems,Technology,Stanford University,54127,3205,118612,180437,301292,88.1,25.4,Medium,Yes
+265,Architecture,Design,Carnegie Mellon,18386,15228,113964,178779,249797,85.0,4.9,Medium,No
+266,Chemistry,STEM,UCLA,25046,15610,104573,168192,223691,89.1,11.3,High,Yes
+267,Biology,Life Sciences,University of Texas,27424,17312,53927,93249,147510,82.7,15.3,Medium,Yes
+268,International Relations,Humanities,Cornell University,40222,8223,90451,118611,242875,86.9,6.8,Medium,No
+269,Supply Chain Management,Business,Harvard University,14771,22974,52785,76856,141835,82.5,13.0,Medium,No
+270,Psychology,Humanities,UC Berkeley,29849,19311,45754,69909,93943,97.5,10.2,Medium,No
+271,Nursing,Healthcare,University of Michigan,37961,11655,73383,122180,198171,98.2,18.0,Very High,No
+272,Chemical Engineering,Engineering,UC Berkeley,26853,13132,104575,140439,271987,89.4,2.3,Medium,Yes
+273,Biomedical Engineering,Engineering,University of Washington,13527,8908,110139,176840,259333,97.2,15.1,Medium,Yes
+274,UX/UI Design,Design,MIT,51690,4119,49315,72811,101142,85.5,7.9,Medium,No
+275,Mathematics,STEM,UC Berkeley,47240,19001,104240,160646,249442,95.1,15.8,Medium,Yes
+276,Chemical Engineering,Engineering,UCLA,47555,17940,102484,144390,274908,79.1,18.7,High,Yes
+277,Digital Media,Design,University of Michigan,46772,22150,49433,87000,123779,88.0,6.7,Medium,No
+278,Chemical Engineering,Engineering,University of Michigan,22323,1521,46037,80353,91503,81.5,6.6,High,Yes
+279,Mechanical Engineering,Engineering,UC Berkeley,47066,20570,109154,194572,277471,96.2,3.1,Medium,Yes
+280,Biomedical Engineering,Engineering,UCLA,45675,12045,83174,112298,216639,96.3,32.9,Medium,Yes
+281,Information Systems,Technology,MIT,21815,3356,47796,79081,90345,92.2,4.4,High,Yes
+282,Chemical Engineering,Engineering,MIT,53607,23369,58889,105540,122213,87.8,5.7,Medium,Yes
+283,Industrial Engineering,Engineering,University of Texas,46134,3278,106653,146336,217413,80.8,5.8,Very High,Yes
+284,Business Administration,Business,UCLA,58849,20743,63646,108084,159124,89.5,15.4,High,No
+285,Health Sciences,Healthcare,University of Washington,49818,4602,78280,137230,166182,84.6,3.7,High,No
+286,Software Engineering,Technology,Stanford University,34029,11839,110029,145892,237413,88.8,2.8,High,Yes
+287,Mechanical Engineering,Engineering,University of Michigan,32577,5994,105439,169210,203437,89.5,28.8,Very High,Yes
+288,Economics,Business,UCLA,15205,17747,102859,142982,269952,93.4,24.5,Very High,No
+289,Chemical Engineering,Engineering,UC Berkeley,42603,21050,76720,112563,151111,96.2,11.0,Medium,Yes
+290,Digital Media,Design,Cornell University,43014,22673,98565,147150,180307,79.7,10.4,Very High,No
+291,Artificial Intelligence,Technology,University of Texas,14942,16706,100301,166308,185978,81.8,16.5,High,Yes
+292,Chemistry,STEM,UC Berkeley,15733,20019,105936,175253,276076,92.1,13.2,Medium,Yes
+293,Architecture,Design,University of Washington,36767,9236,103281,147406,277325,79.5,16.4,Very High,No
+294,Business Administration,Business,Harvard University,12862,7916,105634,183439,257052,83.5,30.4,Medium,No
+295,Cybersecurity,Technology,Carnegie Mellon,32526,10870,75539,133232,181932,94.6,4.1,Medium,Yes
+296,Mechanical Engineering,Engineering,Harvard University,54289,14325,92888,146651,190939,87.3,30.3,High,Yes
+297,Supply Chain Management,Business,University of Washington,55961,16889,57196,81288,107069,80.6,19.2,Very High,No
+298,Biochemistry,Life Sciences,University of Michigan,36291,24851,58056,92914,117167,89.5,24.7,Very High,Yes
+299,Computer Science,Technology,MIT,15367,9051,115943,181119,272090,84.1,16.4,Very High,Yes
+300,Electrical Engineering,Engineering,UC Berkeley,35552,24842,64405,105684,162779,89.3,2.2,Very High,Yes
+301,Accounting,Business,UCLA,44852,3942,86289,147543,158217,98.9,33.5,High,No
+302,Digital Media,Design,University of Texas,41459,22049,111552,196107,279488,97.0,20.6,Very High,No
+303,Biotechnology,Life Sciences,Cornell University,53288,15250,89024,149462,244611,80.6,11.1,Medium,Yes
+304,Chemistry,STEM,Carnegie Mellon,52725,10489,88723,120886,211610,95.6,8.1,High,Yes
+305,Data Science,Technology,Cornell University,34628,1312,48616,84585,131911,87.2,28.9,High,Yes
+306,Political Science,Humanities,University of Texas,20797,4021,77780,119083,200274,80.9,26.0,Medium,No
+307,Political Science,Humanities,Harvard University,34746,10162,52738,77499,134150,89.4,18.0,High,No
+308,Statistics,STEM,UCLA,40455,8061,100383,155864,255224,92.6,17.7,High,Yes
+309,Mechanical Engineering,Engineering,Carnegie Mellon,54273,3937,80831,141818,146069,93.1,28.4,Very High,Yes
+310,Pharmacy,Healthcare,MIT,54596,10917,99589,141883,202845,87.6,28.9,Very High,No
+311,Genetics,Life Sciences,University of Texas,57512,22238,58654,78826,141289,87.5,27.9,High,Yes
+312,Political Science,Humanities,Stanford University,40687,1487,62978,111834,128285,96.8,8.9,Very High,No
+313,Physics,STEM,Harvard University,42774,21930,82214,147374,157958,96.4,30.9,High,Yes
+314,Physics,STEM,UC Berkeley,61599,21706,119960,202952,305432,83.7,19.8,Very High,Yes
+315,Pharmacy,Healthcare,University of Texas,64321,22597,102065,166685,225061,94.4,3.6,Very High,No
+316,Biomedical Engineering,Engineering,Cornell University,43636,7204,117876,198620,228156,88.2,19.7,Very High,Yes
+317,Artificial Intelligence,Technology,University of Washington,13000,14187,79196,136921,212659,78.8,17.0,High,Yes
+318,Supply Chain Management,Business,University of Michigan,54737,15591,47319,63638,87125,84.5,17.9,High,No
+319,Pharmacy,Healthcare,University of Texas,13517,9535,69388,119362,156397,83.9,7.9,Very High,No
+320,Marketing,Business,Carnegie Mellon,24853,21789,59656,101608,133742,79.3,17.8,Very High,No
+321,Nursing,Healthcare,Carnegie Mellon,49530,13070,97391,174977,210856,90.4,7.7,Medium,No
+322,UX/UI Design,Design,UCLA,52534,3912,117072,180813,265898,87.0,32.4,High,No
+323,Aerospace Engineering,Engineering,UC Berkeley,19234,3887,49667,68985,90566,91.2,9.1,Medium,Yes
+324,UX/UI Design,Design,Carnegie Mellon,30173,1545,99692,138990,252760,83.5,23.9,Very High,No
+325,Chemical Engineering,Engineering,University of Michigan,62824,8249,72344,94159,201334,98.7,9.7,High,Yes
+326,Information Systems,Technology,University of Washington,25305,5091,112824,169024,209089,82.6,12.0,High,Yes
+327,Civil Engineering,Engineering,University of Washington,46605,18112,48239,79556,127870,78.9,16.3,Very High,Yes
+328,Pharmacy,Healthcare,University of Michigan,21206,19344,95735,130810,230492,94.7,26.3,Very High,No
+329,Marketing,Business,University of Washington,45538,24344,108841,156987,266516,98.7,22.3,Very High,No
+330,Computer Science,Technology,UC Berkeley,52123,5950,66615,95564,177204,78.8,2.9,Very High,Yes
+331,Cybersecurity,Technology,University of Texas,53558,573,90175,127806,169033,80.1,14.0,High,Yes
+332,Nursing,Healthcare,University of Texas,17276,17803,63264,104292,157713,82.3,23.6,High,No
+333,Biomedical Engineering,Engineering,Cornell University,19360,3375,65406,94389,138900,79.3,17.3,Medium,Yes
+334,Biochemistry,Life Sciences,Stanford University,43555,5512,53634,87616,107835,92.5,5.0,Very High,Yes
+335,Electrical Engineering,Engineering,Stanford University,61453,10878,79769,115974,182056,84.5,5.7,Medium,Yes
+336,International Relations,Humanities,UCLA,45439,7302,94672,135636,249111,95.2,11.2,Very High,No
+337,Health Sciences,Healthcare,Harvard University,54477,2982,68839,99815,156938,93.5,25.5,Very High,No
+338,Electrical Engineering,Engineering,UCLA,16966,20381,63940,90715,156611,83.3,5.9,Medium,Yes
+339,Chemical Engineering,Engineering,Stanford University,47847,11596,57776,92816,135927,85.0,27.8,Medium,Yes
+340,Software Engineering,Technology,University of Washington,54413,14246,110327,158569,254745,87.1,9.9,Very High,Yes
+341,Statistics,STEM,MIT,29747,1713,45416,67373,108304,90.1,27.9,Medium,Yes
+342,Accounting,Business,Harvard University,20861,6711,58293,85122,147180,97.8,31.1,Very High,No
+343,Supply Chain Management,Business,UC Berkeley,59547,7284,77805,127212,198143,96.4,2.3,High,No
+344,Statistics,STEM,University of Washington,40241,880,76282,100398,183296,81.1,14.7,High,Yes
+345,International Relations,Humanities,UC Berkeley,56895,7460,82304,135523,214349,78.2,5.4,Medium,No
+346,Business Administration,Business,Cornell University,57751,15270,96121,156572,190733,84.1,29.0,Very High,No
+347,Psychology,Humanities,Cornell University,38312,21298,71902,115175,143409,78.5,24.4,High,No
+348,Public Health,Healthcare,University of Michigan,41394,2853,51458,77758,139245,85.7,21.5,Medium,No
+349,Digital Media,Design,UCLA,29968,17467,85925,121921,155950,98.1,25.1,Very High,No
+350,Nursing,Healthcare,University of Washington,52525,23958,95666,138450,182967,83.9,28.8,High,No
+351,Biomedical Engineering,Engineering,UCLA,22302,1402,54754,76360,114461,82.0,22.1,Very High,Yes
+352,Civil Engineering,Engineering,UCLA,19878,8439,86548,116529,181960,87.5,7.1,Medium,Yes
+353,Political Science,Humanities,Harvard University,48960,3633,119943,207152,285172,95.1,14.8,High,No
+354,Public Health,Healthcare,Stanford University,46584,3887,113661,190734,315841,88.2,17.3,Very High,No
+355,Biology,Life Sciences,UC Berkeley,53413,3455,97253,159697,193237,84.2,25.7,Very High,Yes
+356,Chemical Engineering,Engineering,MIT,31118,6698,53491,84021,123626,92.9,26.3,High,Yes
+357,Mathematics,STEM,Carnegie Mellon,47014,5072,46164,64363,108981,89.1,33.4,Medium,Yes
+358,Economics,Business,UC Berkeley,61481,12807,109679,159519,209651,92.1,28.1,Very High,No
+359,Supply Chain Management,Business,University of Texas,40272,9282,58489,94570,108208,97.1,5.0,Very High,No
+360,Economics,Business,Stanford University,26230,1273,109338,151877,289247,87.2,32.3,High,No
+361,Physics,STEM,University of Washington,29168,13835,81073,131210,219564,87.5,2.2,Very High,Yes
+362,Information Systems,Technology,Cornell University,39106,14155,87640,156591,216814,90.5,25.4,Very High,Yes
+363,Marketing,Business,University of Michigan,21141,6260,107904,180886,219695,84.4,10.7,Very High,No
+364,Supply Chain Management,Business,MIT,57195,16079,75602,110323,210967,86.7,33.5,Medium,No
+365,Biomedical Engineering,Engineering,University of Washington,19113,23473,118799,193673,279762,93.9,8.2,Very High,Yes
+366,Mathematics,STEM,UC Berkeley,46882,2128,78581,103873,218208,91.7,4.1,Medium,Yes
+367,Mathematics,STEM,Harvard University,42710,16467,109931,165554,238325,92.5,15.1,Very High,Yes
+368,Biotechnology,Life Sciences,UC Berkeley,56484,13541,94547,169305,243652,88.4,16.0,High,Yes
+369,Artificial Intelligence,Technology,Carnegie Mellon,21738,11633,78056,105280,163109,87.8,29.8,Medium,Yes
+370,Sociology,Humanities,Carnegie Mellon,59711,10325,55280,91602,101014,78.2,11.3,Very High,No
+371,Statistics,STEM,Carnegie Mellon,54728,18232,48901,81346,104526,78.4,20.5,High,Yes
+372,Civil Engineering,Engineering,University of Texas,47281,8892,64839,92821,132067,85.4,4.1,Medium,Yes
+373,Physics,STEM,University of Michigan,13964,15638,77282,105963,149443,92.4,11.9,High,Yes
+374,Sociology,Humanities,University of Texas,50383,2148,56233,100807,104360,78.3,22.6,High,No
+375,Accounting,Business,University of Michigan,63849,4346,113729,189019,277749,85.4,2.4,Very High,No
+376,Political Science,Humanities,Harvard University,54432,17393,85415,145554,162317,80.8,23.2,Very High,No
+377,Accounting,Business,Harvard University,33876,13917,96361,158145,269315,89.6,34.7,Medium,No
+378,Graphic Design,Design,MIT,14116,3396,46287,62840,99438,97.2,18.2,Medium,No
+379,Economics,Business,Stanford University,39529,14651,48253,76661,91824,90.8,19.5,Medium,No
+380,Nursing,Healthcare,University of Michigan,48563,11401,106209,177010,257925,79.1,20.6,Very High,No
+381,Aerospace Engineering,Engineering,MIT,24005,5199,59066,87490,127998,89.2,19.6,Very High,Yes
+382,International Relations,Humanities,MIT,15315,17728,76468,105955,155508,95.9,21.1,High,No
+383,Information Systems,Technology,UCLA,62506,18062,54058,88679,124430,90.5,19.0,Very High,Yes
+384,Electrical Engineering,Engineering,University of Washington,63843,5941,78939,124996,147947,80.1,22.2,Medium,Yes
+385,Biochemistry,Life Sciences,MIT,15821,12300,51216,85798,135011,96.0,10.1,Very High,Yes
+386,Accounting,Business,Stanford University,61456,18305,118484,209222,245206,82.1,31.0,Medium,No
+387,Computer Science,Technology,Stanford University,23683,3377,72531,112191,145412,87.5,5.8,Very High,Yes
+388,Chemical Engineering,Engineering,Harvard University,21814,780,58264,99463,133638,80.3,30.4,Medium,Yes
+389,Mechanical Engineering,Engineering,Cornell University,50475,18290,54486,92230,117755,88.4,30.1,Medium,Yes
+390,Aerospace Engineering,Engineering,UCLA,32717,3837,46363,81712,107792,96.3,23.2,High,Yes
+391,Artificial Intelligence,Technology,University of Michigan,24265,4688,59326,97804,160146,98.2,18.6,Medium,Yes
+392,Information Systems,Technology,UCLA,46503,17005,70658,117202,152554,84.0,3.2,High,Yes
+393,Electrical Engineering,Engineering,UC Berkeley,58293,13624,85219,137205,219635,96.8,12.3,Very High,Yes
+394,Health Sciences,Healthcare,University of Michigan,49227,8839,62890,86346,150890,88.9,14.7,High,No
+395,Marketing,Business,Carnegie Mellon,51107,15292,105384,186700,192702,93.0,3.5,Medium,No
+396,Pharmacy,Healthcare,UCLA,46231,16386,54600,97261,122397,96.7,19.3,Medium,No
+397,Physics,STEM,University of Michigan,35613,17870,80435,126297,183484,78.2,7.4,Medium,Yes
+398,Architecture,Design,Cornell University,44893,14015,64171,108684,139290,92.5,27.2,High,No
+399,Pharmacy,Healthcare,University of Washington,35476,24230,58925,79093,161745,80.0,24.0,High,No
+400,UX/UI Design,Design,MIT,62546,19940,55271,74495,137820,92.3,14.8,Very High,No
+401,Digital Media,Design,UC Berkeley,25170,22696,87797,129626,217344,93.9,17.9,Medium,No
+402,Biotechnology,Life Sciences,MIT,38705,6282,66495,102716,172995,98.7,20.6,Medium,Yes
+403,Graphic Design,Design,UC Berkeley,35557,22446,68786,121617,187994,86.4,21.4,High,No
+404,Architecture,Design,University of Michigan,40719,15618,81218,135560,160215,83.3,28.9,High,No
+405,Nursing,Healthcare,Stanford University,57642,7419,95474,131271,223876,95.5,26.9,High,No
+406,Biochemistry,Life Sciences,UC Berkeley,63289,23144,109715,194619,210809,89.7,27.0,High,Yes
+407,UX/UI Design,Design,University of Washington,25226,6658,84773,112396,226185,81.0,28.6,High,No
+408,Software Engineering,Technology,University of Texas,23503,10261,71881,103567,186468,79.1,4.1,Very High,Yes
+409,Health Sciences,Healthcare,Cornell University,48889,3978,92594,146106,226520,83.4,32.3,Medium,No
+410,Finance,Business,Carnegie Mellon,48444,7283,56129,87017,131808,92.9,27.4,Very High,No
+411,Biomedical Engineering,Engineering,Carnegie Mellon,39112,24218,96866,151557,219588,79.6,19.8,Medium,Yes
+412,Political Science,Humanities,UC Berkeley,47349,23832,100264,179902,278132,96.8,5.8,Very High,No
+413,Architecture,Design,Harvard University,61078,13059,49817,72946,138437,83.0,11.1,Very High,No
+414,Computer Science,Technology,University of Washington,28104,10603,115905,202302,308343,86.9,24.8,High,Yes
+415,Mathematics,STEM,MIT,30734,10126,105294,161344,206923,83.7,21.6,High,Yes
+416,Software Engineering,Technology,Carnegie Mellon,44802,11512,101663,133256,192276,83.8,10.2,Very High,Yes
+417,Cybersecurity,Technology,UC Berkeley,14931,20063,77256,116417,204463,81.8,6.3,High,Yes
+418,Statistics,STEM,UC Berkeley,35975,20808,88080,130724,184258,84.8,19.5,Very High,Yes
+419,Accounting,Business,UCLA,60670,821,56267,81658,155338,94.4,32.7,Medium,No
+420,Supply Chain Management,Business,UCLA,58178,11594,56024,90744,150597,83.9,24.1,Very High,No
+421,Public Health,Healthcare,University of Texas,56278,18299,82603,131880,159340,88.1,7.7,Medium,No
+422,Accounting,Business,Harvard University,54721,4264,54133,95801,121536,92.4,14.7,High,No
+423,Pharmacy,Healthcare,UCLA,20749,17701,45940,67155,103607,91.9,23.4,Very High,No
+424,Biomedical Engineering,Engineering,MIT,14161,3948,106794,138952,239955,79.7,11.3,Very High,Yes
+425,Graphic Design,Design,Carnegie Mellon,37663,6366,76226,101002,182008,90.9,28.5,Very High,No
+426,Genetics,Life Sciences,University of Michigan,29074,17715,93233,146162,208148,81.1,19.2,Very High,Yes
+427,Psychology,Humanities,University of Texas,35364,1569,99360,134481,213301,87.0,17.0,High,No
+428,Cloud Computing,Technology,University of Michigan,16246,4271,116197,157744,253783,86.9,8.6,Medium,Yes
+429,Industrial Engineering,Engineering,University of Texas,13696,11736,89594,157279,172332,97.4,21.1,High,Yes
+430,Mathematics,STEM,University of Michigan,17119,23362,90693,162683,253689,87.6,32.3,Very High,Yes
+431,Mechanical Engineering,Engineering,University of Michigan,61958,23834,103324,157342,198788,93.3,11.1,Very High,Yes
+432,UX/UI Design,Design,Harvard University,12976,5309,55801,89680,102836,91.2,7.9,High,No
+433,Physics,STEM,University of Michigan,54661,18126,80382,124750,163374,86.9,6.4,Very High,Yes
+434,Computer Science,Technology,MIT,38394,1096,88819,149549,217257,95.7,28.0,Medium,Yes
+435,Biology,Life Sciences,Harvard University,23226,12339,66219,104621,175586,88.1,27.4,High,Yes
+436,Chemistry,STEM,Cornell University,15991,4102,66252,113789,181369,92.8,11.3,Medium,Yes
+437,Accounting,Business,University of Michigan,44548,3746,77406,109363,194281,84.0,12.1,Medium,No
+438,Psychology,Humanities,Carnegie Mellon,33543,6205,53784,73756,146049,97.8,8.6,Very High,No
+439,Software Engineering,Technology,Carnegie Mellon,41977,15612,80745,132375,150701,84.6,10.6,Medium,Yes
+440,Industrial Engineering,Engineering,Harvard University,17520,10473,100196,168735,206326,96.8,34.9,Medium,Yes
+441,Pharmacy,Healthcare,Carnegie Mellon,61393,14773,54563,88957,145978,96.5,24.2,Medium,No
+442,Architecture,Design,UC Berkeley,22904,16944,56693,89799,113329,86.8,33.8,High,No
+443,Information Systems,Technology,University of Texas,56602,1663,73734,98252,193823,84.3,30.1,High,Yes
+444,Data Science,Technology,UC Berkeley,14376,19227,109792,177544,246614,88.7,11.1,Medium,Yes
+445,Cloud Computing,Technology,MIT,47965,15999,119302,174275,295357,92.0,5.8,Medium,Yes
+446,Economics,Business,Harvard University,63151,3806,72722,106957,146859,88.7,25.2,High,No
+447,Sociology,Humanities,UC Berkeley,14744,12842,98164,167943,177439,84.7,21.1,Very High,No
+448,Economics,Business,UC Berkeley,25111,12961,105973,189767,200894,98.5,19.7,Very High,No
+449,Biotechnology,Life Sciences,Stanford University,64648,11354,57314,88913,120233,81.0,13.0,High,Yes
+450,Biomedical Engineering,Engineering,UCLA,49448,18357,83029,145041,183586,97.6,20.9,Medium,Yes
+451,Information Systems,Technology,UCLA,24966,24019,92368,136495,238736,93.8,26.1,Medium,Yes
+452,Health Sciences,Healthcare,University of Washington,42319,7296,116709,189523,309379,87.0,14.6,High,No
+453,Data Science,Technology,MIT,64909,12541,116639,200208,237337,87.3,27.3,Very High,Yes
+454,Data Science,Technology,University of Washington,43485,2914,80623,129487,186816,78.7,26.5,Very High,Yes
+455,Cloud Computing,Technology,University of Washington,61968,9080,70520,108387,179876,94.2,13.1,High,Yes
+456,Nursing,Healthcare,UC Berkeley,44454,15754,90384,124018,239361,83.8,11.3,High,No
+457,Biotechnology,Life Sciences,University of Texas,63179,20181,86843,118899,198407,97.4,17.5,Medium,Yes
+458,International Relations,Humanities,Harvard University,60541,7081,119940,186407,263689,78.9,20.3,Medium,No
+459,Digital Media,Design,Stanford University,39379,6291,103426,158260,239891,86.9,6.5,Very High,No
+460,Electrical Engineering,Engineering,University of Washington,44997,6672,84673,131771,160944,85.3,16.4,High,Yes
+461,Digital Media,Design,Cornell University,47607,20879,53073,74130,143952,80.8,22.2,Very High,No
+462,Biomedical Engineering,Engineering,University of Washington,26216,20088,57353,90236,117062,84.9,33.6,Very High,Yes
+463,Chemical Engineering,Engineering,Stanford University,32930,18738,117273,156102,307432,79.7,6.3,Very High,Yes
+464,Physics,STEM,Cornell University,22864,17551,82308,146582,177699,85.4,30.3,Medium,Yes
+465,Data Science,Technology,University of Texas,63392,10392,59707,79286,131241,83.6,5.3,Very High,Yes
+466,Cybersecurity,Technology,MIT,62473,4012,51387,88257,138839,78.4,8.6,High,Yes
+467,Business Administration,Business,Carnegie Mellon,41820,8531,106486,183647,234725,97.1,17.7,High,No
+468,Health Sciences,Healthcare,Cornell University,28804,17587,71807,93358,156224,97.9,15.5,Medium,No
+469,Chemical Engineering,Engineering,University of Michigan,12394,4048,109788,180816,302055,79.2,19.6,High,Yes
+470,Biochemistry,Life Sciences,University of Texas,37632,24520,110420,195371,209235,84.9,5.5,Very High,Yes
+471,Political Science,Humanities,Stanford University,23920,23888,56685,78974,144553,80.5,28.4,Medium,No
+472,Artificial Intelligence,Technology,UC Berkeley,52065,16822,58205,92987,155163,83.1,10.3,Very High,Yes
+473,Biomedical Engineering,Engineering,MIT,21876,24345,83196,135098,182159,90.4,16.1,High,Yes
+474,Sociology,Humanities,Harvard University,44144,12499,87972,120814,243235,85.9,21.3,Medium,No
+475,Biomedical Engineering,Engineering,University of Michigan,15285,16868,79832,125139,177462,92.3,10.4,Very High,Yes
+476,Pharmacy,Healthcare,University of Texas,28928,9601,66239,103740,140896,78.1,20.2,High,No
+477,Business Administration,Business,UC Berkeley,32889,1764,99370,152675,222592,86.6,29.0,Medium,No
+478,Sociology,Humanities,UCLA,18349,10776,47290,75265,90104,84.0,9.3,Medium,No
+479,Biomedical Engineering,Engineering,University of Washington,60814,7585,95192,149090,195533,98.0,29.0,Very High,Yes
+480,Finance,Business,University of Texas,34046,10183,91740,130174,228314,86.4,27.0,Very High,No
+481,Biochemistry,Life Sciences,UCLA,44227,4639,109464,190644,217928,80.1,11.5,High,Yes
+482,Biology,Life Sciences,UC Berkeley,35074,11615,62518,92856,121126,85.9,4.1,Medium,Yes
+483,Accounting,Business,University of Texas,54475,14170,53791,91990,107310,87.4,20.1,High,No
+484,Accounting,Business,University of Texas,22320,19858,69011,110267,147426,78.2,20.4,Very High,No
+485,Business Administration,Business,UCLA,36502,12670,59625,79111,118360,98.7,16.9,Medium,No
+486,Information Systems,Technology,University of Washington,52619,3146,103426,168858,262177,94.2,16.4,High,Yes
+487,Architecture,Design,University of Texas,21988,19904,109327,157154,198372,87.2,12.3,Medium,No
+488,Electrical Engineering,Engineering,Carnegie Mellon,34657,5562,75383,110959,150734,78.5,10.6,Medium,Yes
+489,Political Science,Humanities,University of Texas,44865,15976,49278,70575,131921,92.1,33.0,High,No
+490,Genetics,Life Sciences,University of Michigan,14603,21947,67477,95200,143484,97.6,8.4,High,Yes
+491,Graphic Design,Design,University of Washington,48241,2366,118471,195478,317489,92.2,31.5,High,No
+492,Biomedical Engineering,Engineering,UCLA,37416,21956,118749,160878,235648,86.2,32.7,Very High,Yes
+493,Graphic Design,Design,Carnegie Mellon,40322,3680,97054,157934,197789,85.8,33.3,High,No
+494,Economics,Business,Carnegie Mellon,42957,12775,93519,138199,211666,88.3,8.3,Medium,No
+495,Sociology,Humanities,Stanford University,48357,11365,95591,133264,188212,91.7,17.0,Very High,No
+496,International Relations,Humanities,University of Texas,44246,14368,107165,150121,292732,89.1,9.0,Very High,No
+497,Computer Science,Technology,Cornell University,48524,1296,112745,179274,230425,92.2,34.4,Medium,Yes
+498,Nursing,Healthcare,University of Texas,39118,24074,91200,141744,233030,82.6,17.9,Very High,No
+499,Civil Engineering,Engineering,University of Texas,46865,11147,75739,134164,145066,96.6,8.0,Very High,Yes
+500,UX/UI Design,Design,UC Berkeley,31956,18691,75152,107814,180321,94.6,30.4,High,No
